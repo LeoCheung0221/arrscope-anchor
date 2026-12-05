@@ -1,9 +1,9 @@
 {
-  "chain_length": 83,
-  "date": "2026-12-05",
-  "files_count": 811,
-  "generated_at": "2026-12-05 10:41:23",
-  "prev": "797c4c93efe38c7319cf1f42596f8821d6910b66657cc69468dcc1bbaa1a3426",
-  "root": "4013e415cf60a6921d2e88257ec973f4c74386fabf8ee1510912af9887aa89a0",
+  "chain_length": 84,
+  "date": "2026-12-06",
+  "files_count": 818,
+  "generated_at": "2026-12-06 07:58:01",
+  "prev": "c5959e7027e21bb36a0c3e5c76d42fc937a431e30fb1b1269d24c16e9d3812f4",
+  "root": "5a307acce78e25688d5298747bb854b1afdbfafe1183e1ea08cf52825b9a1179",
   "schema": "narrscope-anchor/v1"
 }
